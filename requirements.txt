@@ -1,0 +1,8 @@
+streamlit
+scikit-learn
+nltk
+scipy
+pandas
+plotly
+fpdf
+wordcloud
